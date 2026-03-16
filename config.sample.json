@@ -1,0 +1,16 @@
+{
+  "api_id": "your_16_char_api_id",
+  "api_key": "your_128_character_api_key_from_lunanode_control_panel",
+  "snapshots": [
+    {
+      "name": "your_vm_name",
+      "vm_id": "your_vm_id"
+    }
+  ],
+  "volumes": [
+    {
+      "label_prefix": "your_volume_label",
+      "volume_id": "your_volume_id"
+    }
+  ]
+}
